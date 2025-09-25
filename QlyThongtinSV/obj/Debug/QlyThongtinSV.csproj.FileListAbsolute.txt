@@ -1,0 +1,11 @@
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\obj\Debug\QlyThongtinSV.csproj.AssemblyReference.cache
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\obj\Debug\QlyThongtinSV.Form1.resources
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\obj\Debug\QlyThongtinSV.Properties.Resources.resources
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\obj\Debug\QlyThongtinSV.csproj.GenerateResource.cache
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\obj\Debug\QlyThongtinSV.csproj.CoreCompileInputs.cache
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\bin\Debug\QlyThongtinSV.exe.config
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\bin\Debug\QlyThongtinSV.exe
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\bin\Debug\QlyThongtinSV.pdb
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\obj\Debug\QlyThongtinSV.exe
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\obj\Debug\QlyThongtinSV.pdb
+D:\LT_Win\QlyThongtinSV\QlyThongtinSV\obj\Debug\QlyThongtinSV.exe.config
